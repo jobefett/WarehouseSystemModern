@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { FLOORS, Product, SECTIONS } from './product';
 import { ProductService } from './product.service';
 import { ProductForm } from './product-form';
+import { ThemeService } from './theme.service';
 
 @Component({
   selector: 'app-root',
@@ -15,6 +16,7 @@ export class App {
   protected readonly sections = SECTIONS;
 
   private readonly products = inject(ProductService).products;
+  protected readonly themeService = inject(ThemeService);
 
   // stanje filtera
   protected readonly search = signal('');

@@ -1,6 +1,19 @@
 <header class="top">
   <h1>Warehouse</h1>
-  <button class="primary" (click)="openForm()">+ Add product</button>
+  <div class="top-actions">
+    <button
+      type="button"
+      class="theme-toggle"
+      [attr.aria-label]="
+        themeService.theme() === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'
+      "
+      [attr.aria-pressed]="themeService.theme() === 'dark'"
+      (click)="themeService.toggle()"
+    >
+      {{ themeService.theme() === 'dark' ? '☀️ Light' : '🌙 Dark' }}
+    </button>
+    <button class="primary" (click)="openForm()">+ Add product</button>
+  </div>
 </header>
 
 @if (formOpen()) {
