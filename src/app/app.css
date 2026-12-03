@@ -4,7 +4,7 @@
   margin: 0 auto;
   padding: 24px;
   font-family: system-ui, sans-serif;
-  color: #222;
+  color: var(--color-text);
 }
 
 .top {
@@ -12,6 +12,11 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 24px;
+}
+
+.top-actions {
+  display: flex;
+  gap: 8px;
 }
 
 h1 {
@@ -33,7 +38,7 @@ h3 {
 .filters {
   width: 220px;
   padding-right: 24px;
-  border-right: 1px solid #ddd;
+  border-right: 1px solid var(--color-border);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -54,7 +59,7 @@ h3 {
 }
 
 .empty {
-  color: #888;
+  color: var(--color-text-muted);
 }
 
 .card {
@@ -63,17 +68,19 @@ h3 {
   align-items: center;
   padding: 12px 14px;
   margin-bottom: 10px;
-  border: 1px solid #ddd;
+  border: 1px solid var(--color-border);
   border-radius: 8px;
+  background: var(--color-surface);
 }
 
 input,
 button {
   font: inherit;
   padding: 8px 10px;
-  border: 1px solid #ccc;
+  border: 1px solid var(--color-control-border);
   border-radius: 6px;
-  background: #fff;
+  background: var(--color-control-bg);
+  color: inherit;
 }
 
 button {
@@ -81,17 +88,17 @@ button {
 }
 
 button:hover {
-  background: #f4f4f4;
+  background: var(--color-control-hover);
 }
 
 button.primary {
-  background: #e8274b;
-  border-color: #e8274b;
-  color: #fff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
 button.primary:hover {
-  background: #c91f3f;
+  background: var(--color-primary-hover);
 }
 
 button.link {

@@ -1,1 +1,46 @@
-/* You can add global styles to this file, and also import other style files */
+/* Theme tokens: light is the default, dark is applied via <html data-theme="dark"> (see ThemeService) */
+:root {
+  color-scheme: light;
+
+  --color-bg: #fff;
+  --color-surface: #fff;
+  --color-text: #222;
+  --color-text-muted: #888;
+  --color-border: #ddd;
+  --color-control-border: #ccc;
+  --color-control-bg: #fff;
+  --color-control-hover: #f4f4f4;
+  --color-disabled-bg: #f0f0f0;
+  --color-disabled-text: #777;
+  --color-primary: #e8274b;
+  --color-primary-hover: #c91f3f;
+  --color-on-primary: #fff;
+  --color-error: #d93025;
+  --color-backdrop: rgb(0 0 0 / 40%);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg: #121417;
+  --color-surface: #1e2126;
+  --color-text: #e6e6e6;
+  --color-text-muted: #9aa0a6;
+  --color-border: #33373d;
+  --color-control-border: #454a52;
+  --color-control-bg: #1e2126;
+  --color-control-hover: #2a2e34;
+  --color-disabled-bg: #2a2e34;
+  --color-disabled-text: #8a8f96;
+  --color-primary: #e8274b;
+  --color-primary-hover: #f0476a;
+  --color-on-primary: #fff;
+  --color-error: #f28b82;
+  --color-backdrop: rgb(0 0 0 / 60%);
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
