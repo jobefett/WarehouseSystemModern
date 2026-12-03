@@ -12,6 +12,18 @@ export class ProductService {
     { code: 'MYTZ 123456', quantity: 100, floor: 1, section: 3 },
     { code: 'UK 13462', quantity: 12, floor: 1, section: 2 },
     { code: 'KOB 8472', quantity: 1, floor: 2, section: 1 },
+    { code: 'XYZ 12345', quantity: 3, floor: 1, section: 2 },
+    { code: 'ABC 12345', quantity: 5, floor: 2, section: 3 },
+    { code: 'ABC 1234', quantity: 5, floor: 2, section: 3 },
+    { code: 'ABC 123', quantity: 5, floor: 2, section: 3 },
+    { code: 'DEF 12345', quantity: 8, floor: 1, section: 1 },
+    { code: 'GHI 12345', quantity: 15, floor: 2, section: 2 },
+    { code: 'JKL 12345', quantity: 20, floor: 1, section: 3 },
+    { code: 'MNO 12345', quantity: 25, floor: 2, section: 1 },
+    { code: 'PQR 12345', quantity: 30, floor: 1, section: 2 },
+    { code: 'STU 12345', quantity: 35, floor: 2, section: 3 },
+    { code: 'VWX 12345', quantity: 40, floor: 1, section: 1 },
+    { code: 'YZA 12345', quantity: 45, floor: 2, section: 2 },
   ]);
 
   readonly products = this._products.asReadonly();
